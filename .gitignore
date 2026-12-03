@@ -1,0 +1,7 @@
+# Private notes and CV documents — never published
+*.md
+
+# Duplicate portrait (site uses assets/me.jpeg)
+8AF455FC-48C9-4D4F-ABF9-29A54F364959_1_105_c.jpeg
+
+.DS_Store

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume — Valentín González Bijou · AI Product Engineer</title>
+  <style>
+    :root { --ink:#1d1d1d; --muted:#6e6e6e; --line:#dedede; --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif; --mono:ui-monospace,"SF Mono",Menlo,monospace; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f3f3; color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; line-height: 1.5; }
+    .bar { max-width: 820px; margin: 0 auto; padding: 22px 20px 0; display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+    .bar a { color: var(--ink); text-decoration: none; }
+    .bar button { font: inherit; font-size: 13px; font-weight: 550; border: 0; background: var(--ink); color: #fff; padding: 11px 20px; border-radius: 99px; cursor: pointer; }
+    .page { max-width: 820px; margin: 18px auto 60px; background: #fff; padding: 54px 60px; border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 20px 50px -30px rgba(0,0,0,.25); }
+    h1 { margin: 0; font-size: 34px; font-weight: 650; letter-spacing: -1.2px; line-height: 1.1; }
+    .role { margin: 6px 0 0; font-size: 15px; font-weight: 550; color: var(--muted); letter-spacing: -.2px; }
+    .contact { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; color: var(--muted); }
+    .contact a { color: var(--ink); }
+    .ph { font-family: var(--mono); color: #a9a9a9; font-size: 11px; }
+    h2 { margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); font-size: 11px; font-weight: 650; letter-spacing: .15em; text-transform: uppercase; }
+    p, li { font-size: 13px; }
+    p { margin: 0; }
+    ul { margin: 8px 0 0; padding-left: 16px; }
+    li { margin: 4px 0; }
+    li::marker { color: #a9a9a9; }
+    .job { margin-top: 16px; }
+    .job-head { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+    .job-head h3 { margin: 0; font-size: 15px; font-weight: 650; letter-spacing: -.3px; }
+    .job-head h3 span { font-weight: 450; color: var(--muted); }
+    .job-head time { font-size: 12px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .sub { margin-top: 2px; font-size: 12px; color: var(--muted); }
+    .skills p { margin: 5px 0; }
+    b { font-weight: 650; }
+    code { font-family: var(--mono); font-size: 11.5px; }
+    @media print {
+      @page { size: A4; margin: 14mm 14mm; }
+      body { background: #fff; }
+      .bar { display: none; }
+      .page { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+      .ph { display: none; }
+      a { text-decoration: none; }
+    }
+    @media (max-width: 640px) { .page { padding: 32px 22px; margin-top: 12px; } .job-head { flex-direction: column; gap: 0; } }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <a href="index.html">← Back to portfolio</a>
+    <button onclick="window.print()">Download PDF</button>
+  </div>
+
+  <main class="page">
+    <h1>Valentín González Bijou</h1>
+    <p class="role">AI Product Engineer · Product-Minded Software Engineer</p>
+    <p class="contact">
+      <span>Badajoz, Spain · Remote (EMEA / US overlap)</span>
+      <a href="mailto:valentingb19@gmail.com">valentingb19@gmail.com</a>
+      <span>+34 677 18 46 45</span>
+      <a href="https://www.linkedin.com/in/valentin-gonzalez-4b8a75a8/">linkedin.com/in/valentin-gonzalez-4b8a75a8</a>
+      <!-- PLACEHOLDER: GitHub + portfolio URL -->
+      <a href="https://github.com/vgb95">github.com/vgb95</a>
+      <a href="https://x.com/VG18_">x.com/VG18_</a>
+      <span><span class="ph">[portfolio-domain]</span></span>
+    </p>
+
+    <h2>Summary</h2>
+    <p>High-agency product engineer with ~4 years shipping and owning production systems — distributed, event-driven backends and payment integrations — now building AI-native products. Cut production errors by &gt;99.9% and deploy times by &gt;80%. Built an autonomous, deterministic multi-agent software factory as a solo side project. Looking to own a product surface end to end at an AI startup or scale-up.</p>
+
+    <h2>Featured AI Project</h2>
+    <div class="job">
+      <div class="job-head">
+        <h3>Autonomous Software Factory (ASF) <span>— Deterministic Multi-Agent Engineering Workflow</span></h3>
+        <time>2026</time>
+      </div>
+      <p class="sub">Solo project · Python 3.12 (zero external dependencies)</p>
+      <ul>
+        <li>Designed and built a persistent state-machine orchestrator that manages AI coding agents from Discovery and DAG-based Task Planning through Implementation, Verification, Remediation and Acceptance.</li>
+        <li>Implemented a <b>deterministic Gate Runner</b> (<code>shell=False</code>, path-traversal protection, strict timeouts, secret redaction) and <b>cryptographic human approval</b> bound to normalized SHA-256 specification hashes.</li>
+        <li>Engineered an append-only JSONL audit log and a <b>three-state reconciliation model</b> for asynchronous workers in isolated git worktrees, preventing blind retries and capping remediation loops before escalating to a human.</li>
+        <!-- PLACEHOLDER: add a metrics bullet once measured (e.g. "Shipped N tasks autonomously, X% passing gates on first attempt") -->
+      </ul>
+    </div>
+
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="job-head"><h3>MOWIZ <span>— Backend Software Engineer</span></h3><time>Apr 2026 – Present</time></div>
+      <p class="sub">Remote, Spain</p>
+      <ul>
+        <li><b>Reduced daily production errors by &gt;99.9%</b> (~20,000/day → &lt;20/day) on the OffStreet platform by resolving cron race conditions, optimizing critical SQL, fixing logging pipelines and redesigning retries.</li>
+        <li>Led the migration of core microservices from <b>Java 17 to Java 21</b>, evolving an event-driven architecture on <b>RabbitMQ</b> with automated <b>Flyway</b> migrations.</li>
+        <li>Designed provider-specific <b>Security Chains</b> and <b>Keycloak</b> integrations, remediating critical vulnerabilities.</li>
+        <li>Delivered backends for Parking F1, reservation/rotation engines (I+D3, EMT) and Map Points; integrated <b>50+ parking facilities</b>, third-party providers and async payment flows.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><h3>NTT DATA <span>— Backend Software Engineer</span></h3><time>Mar 2023 – Mar 2026</time></div>
+      <p class="sub">Remote, Spain</p>
+      <ul>
+        <li>Led the refactor of a mission-critical contracting module from <b>IBM WebSphere</b> to <b>Spring Boot</b> microservices with zero operational disruption.</li>
+        <li>Built CI/CD with <b>GitHub Actions</b>, <b>Docker</b> and <b>AKS</b>, reducing deployment times by <b>over 80%</b>.</li>
+        <li>Engineered payment integrations (<b>Redsys, Bizum, Apple Pay, Google Pay</b>) with strict decimal precision and financial consistency.</li>
+        <li>Developed international orchestration middleware for 5 European markets, with Signaturit e-signatures and automated OCR invoice validation.</li>
+      </ul>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skills">
+      <p><b>AI-Native Engineering:</b> Multi-agent orchestration, deterministic quality gates, automated verification loops, MCP tooling, AI-assisted architecture &amp; code review.</p>
+      <p><b>Product:</b> End-to-end ownership, spec-driven development, impact metrics, partner integrations, business acumen (ADE).</p>
+      <p><b>Backend:</b> Java (17, 21), Python, TypeScript, Spring Boot, Spring Security (Keycloak), microservices, event-driven architecture, RabbitMQ, REST APIs, payments.</p>
+      <p><b>Data &amp; Infra:</b> PostgreSQL, Oracle SQL, MySQL, Flyway, Liquibase, Docker, Kubernetes (AKS), OpenShift, GitHub Actions, Jenkins, Kibana, Grafana, SonarQube.</p>
+      <p><b>Frontend:</b> TypeScript, Angular, HTML5/CSS3.</p>
+    </div>
+
+    <h2>Education</h2>
+    <p><b>Higher Technical Certificate in Web Application Development (DAW)</b> — ILERNA</p>
+    <p style="margin-top:4px"><b>B.A. in Business Administration and Management (ADE)</b> — UNED</p>
+  </main>
+</body>
+</html>
